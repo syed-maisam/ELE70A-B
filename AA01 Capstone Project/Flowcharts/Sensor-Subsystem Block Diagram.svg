@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="444pt" height="1061pt" viewBox="0.00 0.00 444.00 1061.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1056.8)">
+<title>Sensor_Subsystem_Architecture</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-1056.8 440,-1056.8 440,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_physical</title>
+<path fill="#e1f5fe" stroke="#0288d1" stroke-dasharray="5,2" d="M20,-817.2C20,-817.2 227,-817.2 227,-817.2 233,-817.2 239,-823.2 239,-829.2 239,-829.2 239,-1032.8 239,-1032.8 239,-1038.8 233,-1044.8 227,-1044.8 227,-1044.8 20,-1044.8 20,-1044.8 14,-1044.8 8,-1038.8 8,-1032.8 8,-1032.8 8,-829.2 8,-829.2 8,-823.2 14,-817.2 20,-817.2"/>
+<text xml:space="preserve" text-anchor="middle" x="123.5" y="-1030" font-family="Arial" font-size="12.00">PHYSICAL INPUTS &amp; VEHICLE LAYER</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_hardware</title>
+<path fill="#fff3e0" stroke="#f57c00" d="M20,-711.6C20,-711.6 416,-711.6 416,-711.6 422,-711.6 428,-717.6 428,-723.6 428,-723.6 428,-776.4 428,-776.4 428,-782.4 422,-788.4 416,-788.4 416,-788.4 20,-788.4 20,-788.4 14,-788.4 8,-782.4 8,-776.4 8,-776.4 8,-723.6 8,-723.6 8,-717.6 14,-711.6 20,-711.6"/>
+<text xml:space="preserve" text-anchor="middle" x="218" y="-773.6" font-family="Arial" font-size="12.00">SMARTPHONE HARDWARE LAYER (Samsung Galaxy)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_android</title>
+<path fill="#e8f5e9" stroke="#388e3c" d="M38,-606C38,-606 386,-606 386,-606 392,-606 398,-612 398,-618 398,-618 398,-670.8 398,-670.8 398,-676.8 392,-682.8 386,-682.8 386,-682.8 38,-682.8 38,-682.8 32,-682.8 26,-676.8 26,-670.8 26,-670.8 26,-618 26,-618 26,-612 32,-606 38,-606"/>
+<text xml:space="preserve" text-anchor="middle" x="212" y="-668" font-family="Arial" font-size="12.00">ANDROID OS &amp; FRAMEWORK LAYER</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_subsystem</title>
+<path fill="#f3e5f5" stroke="#7b1fa2" d="M31,-198.8C31,-198.8 307,-198.8 307,-198.8 313,-198.8 319,-204.8 319,-210.8 319,-210.8 319,-565.2 319,-565.2 319,-571.2 313,-577.2 307,-577.2 307,-577.2 31,-577.2 31,-577.2 25,-577.2 19,-571.2 19,-565.2 19,-565.2 19,-210.8 19,-210.8 19,-204.8 25,-198.8 31,-198.8"/>
+<text xml:space="preserve" text-anchor="middle" x="169" y="-562.4" font-family="Arial" font-size="12.00">KOTLIN SENSING SUBSYSTEM PIPELINE (100 Hz)</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_output</title>
+<path fill="#ffebee" stroke="#d32f2f" d="M29,-8C29,-8 264,-8 264,-8 270,-8 276,-14 276,-20 276,-20 276,-158 276,-158 276,-164 270,-170 264,-170 264,-170 29,-170 29,-170 23,-170 17,-164 17,-158 17,-158 17,-20 17,-20 17,-14 23,-8 29,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="146.5" y="-155.2" font-family="Arial" font-size="12.00">FEATURE EXTRACTION &amp; OUTPUT LAYER</text>
+</g>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#ffffff" stroke="#0288d1" d="M190.99,-1014.4C190.99,-1014.4 45.01,-1014.4 45.01,-1014.4 39.01,-1014.4 33.01,-1008.4 33.01,-1002.4 33.01,-1002.4 33.01,-988 33.01,-988 33.01,-982 39.01,-976 45.01,-976 45.01,-976 190.99,-976 190.99,-976 196.99,-976 202.99,-982 202.99,-988 202.99,-988 202.99,-1002.4 202.99,-1002.4 202.99,-1008.4 196.99,-1014.4 190.99,-1014.4"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-998.2" font-family="Arial" font-size="10.00">Physical Road Anomaly</text>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-986.2" font-family="Arial" font-size="10.00">(Pothole / Speed Bump / Crack)</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#ffffff" stroke="#0288d1" d="M190.15,-939C190.15,-939 45.85,-939 45.85,-939 39.85,-939 33.85,-933 33.85,-927 33.85,-927 33.85,-912.6 33.85,-912.6 33.85,-906.6 39.85,-900.6 45.85,-900.6 45.85,-900.6 190.15,-900.6 190.15,-900.6 196.15,-900.6 202.15,-906.6 202.15,-912.6 202.15,-912.6 202.15,-927 202.15,-927 202.15,-933 196.15,-939 190.15,-939"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-922.8" font-family="Arial" font-size="10.00">Vehicle Damping &amp; Chassis</text>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-910.8" font-family="Arial" font-size="10.00">(Sedan vs. SUV / Honda CR-V)</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A-&gt;B</title>
+<path fill="none" stroke="black" d="M118,-975.68C118,-968.12 118,-959.17 118,-950.73"/>
+<polygon fill="black" stroke="black" points="121.5,-950.83 118,-940.83 114.5,-950.83 121.5,-950.83"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#ffffff" stroke="#0288d1" d="M203.49,-863.6C203.49,-863.6 32.51,-863.6 32.51,-863.6 26.51,-863.6 20.51,-857.6 20.51,-851.6 20.51,-851.6 20.51,-837.2 20.51,-837.2 20.51,-831.2 26.51,-825.2 32.51,-825.2 32.51,-825.2 203.49,-825.2 203.49,-825.2 209.49,-825.2 215.49,-831.2 215.49,-837.2 215.49,-837.2 215.49,-851.6 215.49,-851.6 215.49,-857.6 209.49,-863.6 203.49,-863.6"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-847.4" font-family="Arial" font-size="10.00">Dashboard Rigid Mechanical Mount</text>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-835.4" font-family="Arial" font-size="10.00">(Suction Clamp over Center Console)</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B-&gt;C</title>
+<path fill="none" stroke="black" d="M118,-900.28C118,-892.72 118,-883.77 118,-875.33"/>
+<polygon fill="black" stroke="black" points="121.5,-875.43 118,-865.43 114.5,-875.43 121.5,-875.43"/>
+</g>
+<!-- D1 -->
+<g id="node4" class="node">
+<title>D1</title>
+<path fill="#ffffff" stroke="#f57c00" d="M207.92,-758C207.92,-758 28.08,-758 28.08,-758 22.08,-758 16.08,-752 16.08,-746 16.08,-746 16.08,-731.6 16.08,-731.6 16.08,-725.6 22.08,-719.6 28.08,-719.6 28.08,-719.6 207.92,-719.6 207.92,-719.6 213.92,-719.6 219.92,-725.6 219.92,-731.6 219.92,-731.6 219.92,-746 219.92,-746 219.92,-752 213.92,-758 207.92,-758"/>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-741.8" font-family="Arial" font-size="10.00">6-DOF Inertial Measurement Unit (IMU)</text>
+<text xml:space="preserve" text-anchor="middle" x="118" y="-729.8" font-family="Arial" font-size="10.00">(Accel: m/s² | Gyro: rad/s)</text>
+</g>
+<!-- C&#45;&gt;D1 -->
+<g id="edge8" class="edge">
+<title>C-&gt;D1</title>
+<path fill="none" stroke="black" d="M118,-824.88C118,-817.6 118,-808.79 118,-799.65"/>
+<polygon fill="black" stroke="black" points="121.5,-799.91 118,-789.91 114.5,-799.91 121.5,-799.91"/>
+<text xml:space="preserve" text-anchor="middle" x="154.27" y="-799.1" font-family="Arial" font-size="9.00"> Chassis Vibration</text>
+</g>
+<!-- E1 -->
+<g id="node6" class="node">
+<title>E1</title>
+<path fill="#ffffff" stroke="#388e3c" d="M202.28,-652.4C202.28,-652.4 45.72,-652.4 45.72,-652.4 39.72,-652.4 33.72,-646.4 33.72,-640.4 33.72,-640.4 33.72,-626 33.72,-626 33.72,-620 39.72,-614 45.72,-614 45.72,-614 202.28,-614 202.28,-614 208.28,-614 214.28,-620 214.28,-626 214.28,-626 214.28,-640.4 214.28,-640.4 214.28,-646.4 208.28,-652.4 202.28,-652.4"/>
+<text xml:space="preserve" text-anchor="middle" x="124" y="-636.2" font-family="Arial" font-size="10.00">android.hardware.SensorManager</text>
+<text xml:space="preserve" text-anchor="middle" x="124" y="-624.2" font-family="Arial" font-size="10.00">(SensorEventListener @ 100 Hz)</text>
+</g>
+<!-- D1&#45;&gt;E1 -->
+<g id="edge9" class="edge">
+<title>D1-&gt;E1</title>
+<path fill="none" stroke="black" d="M119.07,-719.28C119.96,-703.88 121.25,-681.69 122.28,-663.83"/>
+<polygon fill="black" stroke="black" points="125.76,-664.26 122.85,-654.07 118.78,-663.85 125.76,-664.26"/>
+<text xml:space="preserve" text-anchor="middle" x="165.65" y="-693.5" font-family="Arial" font-size="9.00"> Raw I2C/SPI Streams</text>
+</g>
+<!-- D2 -->
+<g id="node5" class="node">
+<title>D2</title>
+<path fill="#ffffff" stroke="#f57c00" d="M408.29,-758C408.29,-758 249.71,-758 249.71,-758 243.71,-758 237.71,-752 237.71,-746 237.71,-746 237.71,-731.6 237.71,-731.6 237.71,-725.6 243.71,-719.6 249.71,-719.6 249.71,-719.6 408.29,-719.6 408.29,-719.6 414.29,-719.6 420.29,-725.6 420.29,-731.6 420.29,-731.6 420.29,-746 420.29,-746 420.29,-752 414.29,-758 408.29,-758"/>
+<text xml:space="preserve" text-anchor="middle" x="329" y="-741.8" font-family="Arial" font-size="10.00">GNSS / GPS Receiver Module</text>
+<text xml:space="preserve" text-anchor="middle" x="329" y="-729.8" font-family="Arial" font-size="10.00">(Lat/Long 6 Decimals | Speed m/s)</text>
+</g>
+<!-- E2 -->
+<g id="node7" class="node">
+<title>E2</title>
+<path fill="#ffffff" stroke="#388e3c" d="M377.6,-652.4C377.6,-652.4 244.4,-652.4 244.4,-652.4 238.4,-652.4 232.4,-646.4 232.4,-640.4 232.4,-640.4 232.4,-626 232.4,-626 232.4,-620 238.4,-614 244.4,-614 244.4,-614 377.6,-614 377.6,-614 383.6,-614 389.6,-620 389.6,-626 389.6,-626 389.6,-640.4 389.6,-640.4 389.6,-646.4 383.6,-652.4 377.6,-652.4"/>
+<text xml:space="preserve" text-anchor="middle" x="311" y="-636.2" font-family="Arial" font-size="10.00">FusedLocationProviderClient</text>
+<text xml:space="preserve" text-anchor="middle" x="311" y="-624.2" font-family="Arial" font-size="10.00">(LocationRequest @ 1 Hz)</text>
+</g>
+<!-- D2&#45;&gt;E2 -->
+<g id="edge10" class="edge">
+<title>D2-&gt;E2</title>
+<path fill="none" stroke="black" d="M325.78,-719.28C323.11,-703.88 319.25,-681.69 316.15,-663.83"/>
+<polygon fill="black" stroke="black" points="319.61,-663.31 314.45,-654.05 312.71,-664.5 319.61,-663.31"/>
+<text xml:space="preserve" text-anchor="middle" x="351.92" y="-693.5" font-family="Arial" font-size="9.00"> Satellite Fixes</text>
+</g>
+<!-- F1 -->
+<g id="node8" class="node">
+<title>F1</title>
+<path fill="#ffffff" stroke="#7b1fa2" d="M226.91,-546.8C226.91,-546.8 45.09,-546.8 45.09,-546.8 39.09,-546.8 33.09,-540.8 33.09,-534.8 33.09,-534.8 33.09,-520.4 33.09,-520.4 33.09,-514.4 39.09,-508.4 45.09,-508.4 45.09,-508.4 226.91,-508.4 226.91,-508.4 232.91,-508.4 238.91,-514.4 238.91,-520.4 238.91,-520.4 238.91,-534.8 238.91,-534.8 238.91,-540.8 232.91,-546.8 226.91,-546.8"/>
+<text xml:space="preserve" text-anchor="middle" x="136" y="-530.6" font-family="Arial" font-size="10.00">1. Static Gravity Vector Calibration</text>
+<text xml:space="preserve" text-anchor="middle" x="136" y="-518.6" font-family="Arial" font-size="10.00">(3s stationary R_phone-&gt;vehicle matrix)</text>
+</g>
+<!-- E1&#45;&gt;F1 -->
+<g id="edge11" class="edge">
+<title>E1-&gt;F1</title>
+<path fill="none" stroke="black" d="M126.15,-613.68C127.93,-598.28 130.5,-576.09 132.57,-558.23"/>
+<polygon fill="black" stroke="black" points="136.03,-558.8 133.7,-548.46 129.07,-558 136.03,-558.8"/>
+<text xml:space="preserve" text-anchor="middle" x="179.55" y="-587.9" font-family="Arial" font-size="9.00"> Raw 100 Hz IMU Events</text>
+</g>
+<!-- F4 -->
+<g id="node11" class="node">
+<title>F4</title>
+<path fill="#ffffff" stroke="#7b1fa2" d="M237.32,-320.6C237.32,-320.6 54.68,-320.6 54.68,-320.6 48.68,-320.6 42.68,-314.6 42.68,-308.6 42.68,-308.6 42.68,-294.2 42.68,-294.2 42.68,-288.2 48.68,-282.2 54.68,-282.2 54.68,-282.2 237.32,-282.2 237.32,-282.2 243.32,-282.2 249.32,-288.2 249.32,-294.2 249.32,-294.2 249.32,-308.6 249.32,-308.6 249.32,-314.6 243.32,-320.6 237.32,-320.6"/>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-304.4" font-family="Arial" font-size="10.00">4. Monotonic Timestamp Interpolation</text>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-292.4" font-family="Arial" font-size="10.00">(SystemClock.elapsedRealtimeNanos())</text>
+</g>
+<!-- E2&#45;&gt;F4 -->
+<g id="edge12" class="edge">
+<title>E2-&gt;F4</title>
+<path fill="none" stroke="black" d="M305.22,-613.69C299.31,-593.13 291,-558.83 291,-528.6 291,-528.6 291,-528.6 291,-375.8 291,-352.64 276.1,-336.79 255.85,-325.94"/>
+<polygon fill="black" stroke="black" points="257.42,-322.81 246.88,-321.66 254.4,-329.13 257.42,-322.81"/>
+<text xml:space="preserve" text-anchor="middle" x="346.27" y="-449.5" font-family="Arial" font-size="9.00"> 1 Hz Monotonic GPS Fixes</text>
+</g>
+<!-- F2 -->
+<g id="node9" class="node">
+<title>F2</title>
+<path fill="#ffffff" stroke="#7b1fa2" d="M220.5,-471.4C220.5,-471.4 59.5,-471.4 59.5,-471.4 53.5,-471.4 47.5,-465.4 47.5,-459.4 47.5,-459.4 47.5,-445 47.5,-445 47.5,-439 53.5,-433 59.5,-433 59.5,-433 220.5,-433 220.5,-433 226.5,-433 232.5,-439 232.5,-445 232.5,-445 232.5,-459.4 232.5,-459.4 232.5,-465.4 226.5,-471.4 220.5,-471.4"/>
+<text xml:space="preserve" text-anchor="middle" x="140" y="-455.2" font-family="Arial" font-size="10.00">2. Butterworth Digital Filtering</text>
+<text xml:space="preserve" text-anchor="middle" x="140" y="-443.2" font-family="Arial" font-size="10.00">(Isolates 1g gravity &amp; engine noise)</text>
+</g>
+<!-- F1&#45;&gt;F2 -->
+<g id="edge3" class="edge">
+<title>F1-&gt;F2</title>
+<path fill="none" stroke="black" d="M137.01,-508.08C137.42,-500.52 137.91,-491.57 138.37,-483.13"/>
+<polygon fill="black" stroke="black" points="141.86,-483.4 138.91,-473.23 134.87,-483.02 141.86,-483.4"/>
+</g>
+<!-- F3 -->
+<g id="node10" class="node">
+<title>F3</title>
+<path fill="#ffffff" stroke="#7b1fa2" d="M232.48,-396C232.48,-396 51.52,-396 51.52,-396 45.52,-396 39.52,-390 39.52,-384 39.52,-384 39.52,-369.6 39.52,-369.6 39.52,-363.6 45.52,-357.6 51.52,-357.6 51.52,-357.6 232.48,-357.6 232.48,-357.6 238.48,-357.6 244.48,-363.6 244.48,-369.6 244.48,-369.6 244.48,-384 244.48,-384 244.48,-390 238.48,-396 232.48,-396"/>
+<text xml:space="preserve" text-anchor="middle" x="142" y="-379.8" font-family="Arial" font-size="10.00">3. Memory-Efficient Circular Ring Buffer</text>
+<text xml:space="preserve" text-anchor="middle" x="142" y="-367.8" font-family="Arial" font-size="10.00">(Asynchronous Kotlin Coroutines IO)</text>
+</g>
+<!-- F2&#45;&gt;F3 -->
+<g id="edge4" class="edge">
+<title>F2-&gt;F3</title>
+<path fill="none" stroke="black" d="M140.5,-432.68C140.71,-425.12 140.95,-416.17 141.18,-407.73"/>
+<polygon fill="black" stroke="black" points="144.68,-407.92 141.45,-397.83 137.68,-407.73 144.68,-407.92"/>
+</g>
+<!-- F3&#45;&gt;F4 -->
+<g id="edge5" class="edge">
+<title>F3-&gt;F4</title>
+<path fill="none" stroke="black" d="M143.01,-357.28C143.42,-349.72 143.91,-340.77 144.37,-332.33"/>
+<polygon fill="black" stroke="black" points="147.86,-332.6 144.91,-322.43 140.87,-332.22 147.86,-332.6"/>
+</g>
+<!-- F5 -->
+<g id="node12" class="node">
+<title>F5</title>
+<path fill="#ffffff" stroke="#7b1fa2" d="M234.55,-245.2C234.55,-245.2 57.45,-245.2 57.45,-245.2 51.45,-245.2 45.45,-239.2 45.45,-233.2 45.45,-233.2 45.45,-218.8 45.45,-218.8 45.45,-212.8 51.45,-206.8 57.45,-206.8 57.45,-206.8 234.55,-206.8 234.55,-206.8 240.55,-206.8 246.55,-212.8 246.55,-218.8 246.55,-218.8 246.55,-233.2 246.55,-233.2 246.55,-239.2 240.55,-245.2 234.55,-245.2"/>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-229" font-family="Arial" font-size="10.00">5. Speed Gate Validation</text>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-217" font-family="Arial" font-size="10.00">(Enforces 30–60 km/h testing window)</text>
+</g>
+<!-- F4&#45;&gt;F5 -->
+<g id="edge6" class="edge">
+<title>F4-&gt;F5</title>
+<path fill="none" stroke="black" d="M146,-281.88C146,-274.32 146,-265.37 146,-256.93"/>
+<polygon fill="black" stroke="black" points="149.5,-257.03 146,-247.03 142.5,-257.03 149.5,-257.03"/>
+</g>
+<!-- G -->
+<g id="node13" class="node">
+<title>G</title>
+<path fill="#fffde7" stroke="#fbc02d" d="M231.78,-139.6C231.78,-139.6 60.22,-139.6 60.22,-139.6 54.22,-139.6 48.22,-133.6 48.22,-127.6 48.22,-127.6 48.22,-113.2 48.22,-113.2 48.22,-107.2 54.22,-101.2 60.22,-101.2 60.22,-101.2 231.78,-101.2 231.78,-101.2 237.78,-101.2 243.78,-107.2 243.78,-113.2 243.78,-113.2 243.78,-127.6 243.78,-127.6 243.78,-133.6 237.78,-139.6 231.78,-139.6"/>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-123.4" font-family="Arial" font-size="10.00">Synchronized SensorWindowPayload</text>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-111.4" font-family="Arial" font-size="10.00">(Structured JSON / Observer Flow)</text>
+</g>
+<!-- F5&#45;&gt;G -->
+<g id="edge13" class="edge">
+<title>F5-&gt;G</title>
+<path fill="none" stroke="black" d="M146,-206.48C146,-191.08 146,-168.89 146,-151.03"/>
+<polygon fill="black" stroke="black" points="149.5,-151.27 146,-141.27 142.5,-151.27 149.5,-151.27"/>
+<text xml:space="preserve" text-anchor="middle" x="205.78" y="-180.7" font-family="Arial" font-size="9.00"> Speed Verified (30–60 km/h)</text>
+</g>
+<!-- H -->
+<g id="node14" class="node">
+<title>H</title>
+<path fill="#ffffff" stroke="#d32f2f" d="M248.72,-54.4C248.72,-54.4 43.28,-54.4 43.28,-54.4 37.28,-54.4 31.28,-48.4 31.28,-42.4 31.28,-42.4 31.28,-28 31.28,-28 31.28,-22 37.28,-16 43.28,-16 43.28,-16 248.72,-16 248.72,-16 254.72,-16 260.72,-22 260.72,-28 260.72,-28 260.72,-42.4 260.72,-42.4 260.72,-48.4 254.72,-54.4 248.72,-54.4"/>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-38.2" font-family="Arial" font-size="10.00">Module 2: Anomaly Detection &amp; ML Classifier</text>
+<text xml:space="preserve" text-anchor="middle" x="146" y="-26.2" font-family="Arial" font-size="10.00">(Labeling &amp; 1–5 Severity Index)</text>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>G-&gt;H</title>
+<path fill="none" stroke="black" d="M146,-100.94C146,-90.7 146,-77.73 146,-66.09"/>
+<polygon fill="black" stroke="black" points="149.5,-66.13 146,-56.13 142.5,-66.13 149.5,-66.13"/>
+<text xml:space="preserve" text-anchor="middle" x="198.02" y="-75.1" font-family="Arial" font-size="9.00"> Observer Pattern Emitted</text>
+</g>
+</g>
+</svg>
